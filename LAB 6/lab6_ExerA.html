@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" 
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Rock, Paper, Scissors</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="game.css">
+</head>
+
+<body>
+
+    <!-- Game title and instructions -->
+    <header>
+        <h1>Rock, Paper, Scissors</h1>
+
+        <p>
+            Enter your name, click Start Game, then choose
+            Rock, Paper or Scissors.
+        </p>
+    </header>
+
+    <main>
+
+        <!-- Player registration section -->
+        <section class="panel registration">
+
+            <label for="playerName">Your name:</label>
+
+            <input type="text"
+                   id="playerName"
+                   placeholder="Enter your name">
+
+            <button onclick="startGame()">
+                Start Game
+            </button>
+
+            <p id="welcome"></p>
+
+        </section>
+
+
+        <!-- Game section -->
+        <section class="panel arena">
+
+            <!-- Game choice buttons -->
+            <div class="moves">
+
+                <button onclick="playRound('rock')">
+                    Rock
+                </button>
+
+                <button onclick="playRound('paper')">
+                    Paper
+                </button>
+
+                <button onclick="playRound('scissors')">
+                    Scissors
+                </button>
+
+            </div>
+
+
+            <!-- Player and computer choices -->
+            <div class="versus">
+
+                <!-- Player image -->
+                <div class="choice">
+
+                    <h3>You</h3>
+
+                    <img id="playerImg"
+                         src="rock.png"
+                         alt="Player choice">
+
+                    <p id="playerChoice">Ready</p>
+
+                </div>
+
+
+                <!-- Versus label -->
+                <strong class="vs-label">VS</strong>
+
+
+                <!-- Computer image -->
+                <div class="choice">
+
+                    <h3>Computer</h3>
+
+                    <img id="computerImg"
+                         src="rock.png"
+                         alt="Computer choice">
+
+                    <p id="computerChoice">Ready</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Round result -->
+            <p id="result" aria-live="polite"></p>
+
+        </section>
+
+
+        <!-- Scoreboard section -->
+        <section class="panel scores">
+
+            <span>
+                Wins: <strong id="wins">0</strong>
+            </span>
+
+            <span>
+                Losses: <strong id="losses">0</strong>
+            </span>
+
+            <span>
+                Draws: <strong id="draws">0</strong>
+            </span>
+
+        </section>
+
+
+        <!-- Game history section -->
+        <section class="panel history-section">
+
+            <h2>History</h2>
+
+            <div class="table-wrap">
+
+                <table id="history">
+
+                    <thead>
+                        <tr>
+                            <th>Round</th>
+                            <th>You</th>
+                            <th>Computer</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <!-- Rows are added using JavaScript -->
+                    <tbody id="historyBody"></tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Summary and reset buttons -->
+            <div class="actions">
+
+                <button onclick="showSummary()">
+                    Show Summary
+                </button>
+
+                <button onclick="resetGame()">
+                    Reset
+                </button>
+
+            </div>
+
+
+            <!-- Game summary -->
+            <p id="summary" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer and starting time -->
+    <footer>
+
+        <p id="startTime"></p>
+
+        <p>&copy; 2026 Computer Science Club</p>
+
+    </footer>
+
+
+    <!-- External JavaScript -->
+    <script src="game.js"></script>
+
+</body>
+
+</html>

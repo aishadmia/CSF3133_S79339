@@ -1,0 +1,355 @@
+/* ========================================
+   GENERAL PAGE STYLING
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f2f4;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+header {
+    background-color: #194e6b;
+    color: white;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+header p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* ========================================
+   CONTENT PANELS
+======================================== */
+
+.panel {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   PLAYER REGISTRATION
+======================================== */
+
+.registration {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.registration label {
+    font-weight: normal;
+}
+
+#playerName {
+    width: 220px;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+#playerName:focus {
+    border-color: #2980b9;
+    outline: 2px solid #d6eaf8;
+}
+
+#welcome {
+    flex-basis: 100%;
+    margin: 0;
+    font-weight: bold;
+    color: #194e6b;
+}
+
+#welcome:empty {
+    display: none;
+}
+
+
+/* ========================================
+   BUTTON STYLING
+======================================== */
+
+button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Button hover effect */
+
+button:hover {
+    background-color: #194e6b;
+}
+
+button:active {
+    background-color: #12394f;
+}
+
+button:focus-visible {
+    outline: 2px solid #194e6b;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   GAME CHOICE BUTTONS
+======================================== */
+
+.moves {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   PLAYER VS COMPUTER
+======================================== */
+
+.versus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 10px 0;
+}
+
+.choice {
+    text-align: center;
+}
+
+.choice h3 {
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+
+/* Fixed image size required by the rubric */
+
+.choice img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.choice p {
+    margin: 6px 0 0;
+    text-transform: capitalize;
+    font-size: 13px;
+}
+
+.vs-label {
+    font-size: 20px;
+    color: #666666;
+}
+
+
+/* ========================================
+   GAME RESULT
+======================================== */
+
+#result {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px 0 0;
+}
+
+#result:empty {
+    display: none;
+}
+
+
+/* ========================================
+   SCOREBOARD
+======================================== */
+
+.scores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.scores span {
+    font-size: 14px;
+}
+
+.scores strong {
+    font-weight: bold;
+}
+
+
+/* ========================================
+   HISTORY SECTION
+======================================== */
+
+.history-section h2 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+
+/* ========================================
+   HISTORY TABLE
+======================================== */
+
+#history {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+
+#history th,
+#history td {
+    border: 1px solid #dddddd;
+    padding: 10px;
+    text-align: center;
+}
+
+#history th {
+    background-color: #194e6b;
+    color: white;
+    font-weight: bold;
+}
+
+#history td {
+    text-transform: capitalize;
+}
+
+/* Alternate row colours */
+
+#history tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+/* Highlight the selected row */
+
+#history tbody tr:hover {
+    background-color: #eaf2f8;
+}
+
+
+/* ========================================
+   SUMMARY AND RESET BUTTONS
+======================================== */
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#summary {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 15px 0 0;
+}
+
+#summary:empty {
+    display: none;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    text-align: center;
+    color: #777777;
+    font-size: 12px;
+    padding: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+#startTime:empty {
+    display: none;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .panel {
+        padding: 12px;
+    }
+
+    .registration {
+        gap: 8px;
+    }
+
+    #playerName {
+        flex: 1;
+        min-width: 120px;
+    }
+
+    .versus {
+        gap: 15px;
+    }
+
+    .scores {
+        gap: 12px;
+    }
+
+    #history th,
+    #history td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+}

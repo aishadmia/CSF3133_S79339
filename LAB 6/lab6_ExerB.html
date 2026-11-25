@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Grade Calculator</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="grade.css">
+</head>
+
+<body>
+
+    <!-- Page header -->
+    <header>
+
+        <h1>Student Grade Calculator</h1>
+
+        <p>
+            Enter your name and mark to calculate your grade.
+        </p>
+
+    </header>
+
+
+    <main>
+
+        <!-- Student grade form -->
+        <section class="panel">
+
+            <form name="gradeForm"
+                  onsubmit="return checkMark()">
+
+                <!-- Student name -->
+                <div class="form-group">
+
+                    <label for="name">Name:</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name">
+
+                </div>
+
+
+                <!-- Student mark -->
+                <div class="form-group">
+
+                    <label for="mark">Mark (0-100):</label>
+
+                    <input type="text"
+                           id="mark"
+                           name="mark"
+                           placeholder="Enter your mark">
+
+                </div>
+
+
+                <!-- Form buttons -->
+                <div class="actions">
+
+                    <button type="submit">
+                        Check Grade
+                    </button>
+
+                    <button type="button"
+                            onclick="randomMark()">
+                        Random Mark
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- Grade result -->
+            <p id="result" aria-live="polite"></p>
+
+
+            <!-- Date and time of grade checking -->
+            <p id="checkedTime"></p>
+
+        </section>
+
+
+        <!-- Grade reference table section -->
+        <section class="panel">
+
+            <button type="button"
+                    onclick="showTable()">
+                Show Grade Table
+            </button>
+
+
+            <!-- Table generated using JavaScript -->
+            <div id="tableContainer"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Page footer -->
+    <footer>
+
+        <p>&copy; 2026 Student Grade Calculator</p>
+
+    </footer>
+
+
+    <!-- External JavaScript -->
+    <script src="grade.js"></script>
+
+</body>
+
+</html>

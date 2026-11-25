@@ -1,0 +1,265 @@
+/* ========================================
+   GENERAL PAGE STYLING
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f2f4;
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+header {
+    background-color: #194e6b;
+    color: white;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+header p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* ========================================
+   CONTENT PANELS
+======================================== */
+
+.panel {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   FORM STYLING
+======================================== */
+
+form {
+    max-width: 450px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    width: 110px;
+    flex-shrink: 0;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #2980b9;
+    outline: 2px solid #d6eaf8;
+}
+
+
+/* ========================================
+   BUTTON STYLING
+======================================== */
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Button hover effect */
+
+button:hover {
+    background-color: #194e6b;
+}
+
+button:active {
+    background-color: #12394f;
+}
+
+button:focus-visible {
+    outline: 2px solid #194e6b;
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   GRADE RESULT
+======================================== */
+
+#result {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0 8px;
+}
+
+#result:empty {
+    display: none;
+}
+
+
+/* ========================================
+   DATE AND TIME
+======================================== */
+
+#checkedTime {
+    color: #777777;
+    font-size: 13px;
+    margin: 8px 0 0;
+}
+
+#checkedTime:empty {
+    display: none;
+}
+
+
+/* ========================================
+   GRADE TABLE CONTAINER
+======================================== */
+
+#tableContainer {
+    margin-top: 15px;
+    overflow-x: auto;
+}
+
+#tableContainer:empty {
+    display: none;
+}
+
+
+/* ========================================
+   GRADE TABLE STYLING
+======================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #dddddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table header */
+
+th {
+    background-color: #194e6b;
+    color: white;
+    font-weight: bold;
+}
+
+/* Alternate row colours */
+
+tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+/* Table row hover effect */
+
+tbody tr:hover {
+    background-color: #eaf2f8;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    text-align: center;
+    color: #777777;
+    font-size: 12px;
+    padding: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .form-group label {
+        width: auto;
+    }
+
+    #result {
+        font-size: 18px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+}
