@@ -1,0 +1,115 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 190px;
+  height: 100%;
+  background-color: #1f2937;
+  padding-top: 24px;
+  box-sizing: border-box;
+}
+
+.sidenav a {
+  display: block;
+  color: #f9fafb;
+  padding: 12px 18px;
+  text-decoration: none;
+  transition: background-color 0.25s ease, padding-left 0.25s ease;
+}
+
+.sidenav a:hover {
+  background-color: #2e7d32;
+  padding-left: 24px;
+}
+
+.main-content {
+  margin-left: 190px;
+  padding: 20px;
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.55);
+  padding: 12px 24px;
+  margin: 0;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.progress-container {
+  background: #e0e0e0;
+  height: 22px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.collapsible {
+  width: 100%;
+  text-align: left;
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.content {
+  display: none;
+  padding: 10px 14px;
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+  border-top: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
