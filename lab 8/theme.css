@@ -1,0 +1,110 @@
+/*
+Error 1 (css/theme.css, line 1): root { -> fixed to :root {.
+ Error 2 (css/theme.css, line 13): .card:hovered -> fixed to .card:hover. 
+ Error 3 (css/theme.css, line 14): Missing semicolon on box-shadow -> added semicolon. */
+
+/* 1. Theme Variables & Typography */
+:root {
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --theme-dark: #1E1035;
+  --theme-soft: #F5F3FF;
+  --theme-accent: #F59E0B;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 2. Navigation Bar & Active Link */
+.bg-brand {
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+.navbar .nav-link.active {
+  color: var(--theme-accent);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* 3. Hero Header Section */
+.hero-header {
+  background-image: linear-gradient(120deg, #1E1035, #5B21B6);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* 4. Sections & Product Cards */
+.bg-soft {
+  background-color: var(--theme-soft);
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+  height: 140px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-thumb-1 {
+  background-image: linear-gradient(135deg, #6366F1, #EC4899);
+}
+
+.product-thumb-2 {
+  background-image: linear-gradient(135deg, #F59E0B, #7C3AED);
+}
+
+.product-thumb-3 {
+  background-image: linear-gradient(135deg, #4338CA, #1E1B4B);
+}
+
+/* 5. Branded Action Button */
+.btn-accent {
+  background-color: var(--theme-accent);
+  border-color: var(--theme-accent);
+  color: #111827;
+  font-weight: 600;
+}
+
+.btn-accent:hover {
+  background-color: #D97706;
+  border-color: #D97706;
+  color: #111827;
+}
+
+/* 6. Footer Styling */
+footer {
+  background-color: #212529;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 20px;
+}
+
