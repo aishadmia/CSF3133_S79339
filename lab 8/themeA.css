@@ -1,0 +1,136 @@
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .navbar-brand, .section-title {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Navbar & Brand Styling */
+#mainNav,
+.bg-brand-dark,
+.site-footer {
+  background-color: var(--brand-dark);
+}
+
+#mainNav .nav-link.active,
+#mainNav .nav-link:hover {
+  color: var(--brand-accent);
+}
+
+/* Branded Accent Button & Badge */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1A252B;
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #DCA032;
+  border-color: #DCA032;
+  color: #1A252B;
+}
+
+.badge-accent {
+  background-color: var(--brand-accent);
+  color: #1A252B;
+}
+
+/* Section Helpers */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.accent-bar {
+  width: 60px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* Hero Carousel */
+.hero-slide {
+  min-height: 440px;
+  background-size: cover;
+  background-position: center;
+  padding: 3.5rem 1rem;
+}
+
+.hero-slide .container {
+  min-height: 360px;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.72), rgba(14, 116, 144, 0.72));
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(rgba(14, 116, 144, 0.78), rgba(11, 60, 73, 0.78));
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(rgba(11, 60, 73, 0.8), rgba(29, 120, 116, 0.75));
+}
+
+.hero-text {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.hero-slide p.lead {
+  max-width: 620px;
+}
+
+/* Room Cards */
+.room-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.featured-card {
+  border: 2px solid var(--brand-accent);
+}
+
+.room-img {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-img-1 {
+  background-image: linear-gradient(135deg, #0E7490, #2A9D8F);
+}
+
+.room-img-2 {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-img-3 {
+  background-image: linear-gradient(135deg, #0B3C49, #1D7874);
+}
+
+/* Footer Links */
+.footer-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
