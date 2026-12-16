@@ -1,136 +1,110 @@
-:root {
-  --brand: #0E7490;
-  --brand-dark: #0B3C49;
-  --brand-sand: #FDF6E7;
-  --brand-accent: #F2B544;
+/*
+Error 1 (css/theme.css, line 1): root { -> fixed to :root {.
+ Error 2 (css/theme.css, line 13): .card:hovered -> fixed to .card:hover. 
+ Error 3 (css/theme.css, line 14): Missing semicolon on box-shadow -> added semicolon. */
 
-  --bs-primary: #0E7490;
-  --bs-primary-rgb: 14, 116, 144;
-  --bs-body-color: #22333B;
-  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+/* 1. Theme Variables & Typography */
+:root {
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --theme-dark: #1E1035;
+  --theme-soft: #F5F3FF;
+  --theme-accent: #F59E0B;
 }
 
 body {
-  color: var(--bs-body-color);
   font-family: var(--bs-body-font-family);
-  overflow-x: hidden;
 }
 
-h1, h2, h3, h4, .navbar-brand, .section-title {
-  font-family: "Playfair Display", Georgia, serif;
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: "Poppins", Arial, sans-serif;
 }
 
-/* Navbar & Brand Styling */
-#mainNav,
-.bg-brand-dark,
-.site-footer {
-  background-color: var(--brand-dark);
+p {
+  line-height: 1.6;
 }
 
-#mainNav .nav-link.active,
-#mainNav .nav-link:hover {
-  color: var(--brand-accent);
+/* 2. Navigation Bar & Active Link */
+.bg-brand {
+  background-color: var(--bs-primary);
 }
 
-/* Branded Accent Button & Badge */
-.btn-accent {
-  background-color: var(--brand-accent);
-  border-color: var(--brand-accent);
-  color: #1A252B;
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+.navbar .nav-link.active {
+  color: var(--theme-accent);
   font-weight: 600;
+  text-decoration: underline;
 }
 
-.btn-accent:hover,
-.btn-accent:focus {
-  background-color: #DCA032;
-  border-color: #DCA032;
-  color: #1A252B;
-}
-
-.badge-accent {
-  background-color: var(--brand-accent);
-  color: #1A252B;
-}
-
-/* Section Helpers */
-.bg-sand {
-  background-color: var(--brand-sand);
-}
-
-.accent-bar {
-  width: 60px;
-  height: 4px;
-  background-color: var(--brand-accent);
-  border-radius: 2px;
-}
-
-/* Hero Carousel */
-.hero-slide {
-  min-height: 440px;
+/* 3. Hero Header Section */
+.hero-header {
+  background-image: linear-gradient(120deg, #1E1035, #5B21B6);
   background-size: cover;
   background-position: center;
-  padding: 3.5rem 1rem;
-}
-
-.hero-slide .container {
-  min-height: 360px;
-}
-
-.hero-slide-1 {
-  background-image: linear-gradient(rgba(11, 60, 73, 0.72), rgba(14, 116, 144, 0.72));
-}
-
-.hero-slide-2 {
-  background-image: linear-gradient(rgba(14, 116, 144, 0.78), rgba(11, 60, 73, 0.78));
-}
-
-.hero-slide-3 {
-  background-image: linear-gradient(rgba(11, 60, 73, 0.8), rgba(29, 120, 116, 0.75));
 }
 
 .hero-text {
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
-.hero-slide p.lead {
-  max-width: 620px;
+/* 4. Sections & Product Cards */
+.bg-soft {
+  background-color: var(--theme-soft);
 }
 
-/* Room Cards */
-.room-card {
-  border-radius: 12px;
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
   overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.featured-card {
-  border: 2px solid var(--brand-accent);
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
 }
 
-.room-img {
-  height: 170px;
+.product-thumb {
+  height: 140px;
   background-size: cover;
   background-position: center;
 }
 
-.room-img-1 {
-  background-image: linear-gradient(135deg, #0E7490, #2A9D8F);
+.product-thumb-1 {
+  background-image: linear-gradient(135deg, #6366F1, #EC4899);
 }
 
-.room-img-2 {
-  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+.product-thumb-2 {
+  background-image: linear-gradient(135deg, #F59E0B, #7C3AED);
 }
 
-.room-img-3 {
-  background-image: linear-gradient(135deg, #0B3C49, #1D7874);
+.product-thumb-3 {
+  background-image: linear-gradient(135deg, #4338CA, #1E1B4B);
 }
 
-/* Footer Links */
-.footer-link {
-  color: rgba(255, 255, 255, 0.7);
-  text-decoration: none;
+/* 5. Branded Action Button */
+.btn-accent {
+  background-color: var(--theme-accent);
+  border-color: var(--theme-accent);
+  color: #111827;
+  font-weight: 600;
 }
 
-.footer-link:hover {
+.btn-accent:hover {
+  background-color: #D97706;
+  border-color: #D97706;
+  color: #111827;
+}
+
+/* 6. Footer Styling */
+footer {
+  background-color: #212529;
   color: #FFFFFF;
-  text-decoration: underline;
+  text-align: center;
+  padding: 20px;
 }
+
